@@ -1,8 +1,9 @@
+Hola, esta es la Wiki de mis prácticas de LTAW!! :)
 ![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/portada_libros.jpg)
 
 # Índice
-   * [Curriculum Vitae](##CurriculumVitae)
-   * [Equipo](##Equipo)
+   * [Curriculum Vitae](#CurriculumVitae)
+   * [Equipo](#Equipo)
    * [Enlaces](##Enlaces)
    * [Autor](##Autor)
    * [Licencia](##Licencia)
