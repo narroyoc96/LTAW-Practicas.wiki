@@ -13,7 +13,6 @@ Por hacer:
 ## Índice
    * [Curriculum Vitae](##CurriculumVitae)
    * [Equipo](##Equipo)
-   * [Calificaciones](##Calificaciones)
    * [Enlaces](##Enlaces)
    * [Licencia](##Licencia)
 
@@ -39,9 +38,9 @@ Por hacer:
 ## Equipo
    El equipo con el que he realizado todas mis prácticas tiene las siguientes características:
 
-
-
-## Calificaciones
+| Fabricante | Procesador | RAM | Sistema Operativo | Edición |
+|------------|------------|-----|-------------------|---------|
+|    HP Pavilion | Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz   2.81 GHz           | 12 Gb | 64 bits  | Windows 10 Home |
 
 ## Enlaces
 
