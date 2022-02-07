@@ -1,3 +1,7 @@
+https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/portada_libros.jpg
+
+https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Ejercicio2-img1.gif
+
 Por hacer:
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
@@ -7,5 +11,21 @@ Por hacer:
 * Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación (Ej. Yo en mis documentaciones utilizo la licencia libre CC-BY-SA)
 
+## Índice
+   * Enlace a mi curriculum vitae
+   * Enlace a mi equipo
+   * Enlace a enlaces
+   * Enlace a Licencia
+
+## Currículum Vitae (CV)
+
+## Equipo 
+
+## Calificaciones
+
+## Enlaces
+
+
+## Licencia
 
 
