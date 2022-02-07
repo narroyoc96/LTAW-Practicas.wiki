@@ -36,7 +36,10 @@ Por hacer:
        * [Instagram](https://www.instagram.com/?hl=es)
        
 
-## Equipo 
+## Equipo
+   El equipo con el que he realizado todas mis prácticas tiene las siguientes características:
+
+
 
 ## Calificaciones
 
