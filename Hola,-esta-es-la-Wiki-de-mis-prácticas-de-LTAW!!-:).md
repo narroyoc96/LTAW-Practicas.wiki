@@ -1,6 +1,6 @@
-https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/portada_libros.jpg
+![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/portada_libros.jpg)
 
-https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Ejercicio2-img1.gif
+
 
 Por hacer:
 
