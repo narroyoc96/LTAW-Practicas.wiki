@@ -16,7 +16,7 @@ Por hacer:
    * [Enlaces](##Enlaces)
    * [Licencia](##Licencia)
 
-## Curriculum Vitae
+##Curriculum Vitae
    * DATOS PERSONALES
      * **Nombre**: Noelia Arroyo
      * **Dirección**: Plaza Mayor, 2
@@ -35,16 +35,16 @@ Por hacer:
        * [Instagram](https://www.instagram.com/?hl=es)
        
 
-## Equipo
+##Equipo
    El equipo con el que he realizado todas mis prácticas tiene las siguientes características:
 
 | Fabricante | Procesador | RAM | Sistema Operativo | Edición |
 |------------|------------|-----|-------------------|---------|
 |    HP Pavilion | Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz   2.81 GHz           | 12 Gb | 64 bits  | Windows 10 Home |
 
-## Enlaces
+##Enlaces
 
 
-## Licencia
+##Licencia
 
 
