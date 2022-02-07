@@ -51,6 +51,7 @@ Por hacer:
 ## Licencia
 ![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/licencia.png)
 
-_Puedes usar todo lo que necesites, siempre y cuando reconozcas la autoría. TSi tienes alguna duda puedes consultarla aquí: [LICENCIA](https://creativecommons.org/licenses/by-sa/4.0/)_
+_Puedes usar todo lo que necesites, siempre y cuando reconozcas la autoría.  
+Si tienes alguna duda puedes consultarla aquí: [LICENCIA](https://creativecommons.org/licenses/by-sa/4.0/)_
 
 
