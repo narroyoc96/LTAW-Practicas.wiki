@@ -1,10 +1,5 @@
 ![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/portada_libros.jpg)
 
-Por hacer:
-
-* índice de contenido: Enlaces a las diferentes secciones de la página principal
-
-
 ## Índice
    * [Curriculum Vitae](##CurriculumVitae)
    * [Equipo](##Equipo)
@@ -12,7 +7,8 @@ Por hacer:
    * [Autor](##Autor)
    * [Licencia](##Licencia)
 
-## Curriculum Vitae  
+## Curriculum Vitae
+
    * DATOS PERSONALES
      * **Nombre**: Noelia Arroyo
      * **Dirección**: Plaza Mayor, 2
@@ -32,6 +28,7 @@ Por hacer:
        
 
 ## Equipo
+
    El equipo con el que he realizado todas mis prácticas tiene las siguientes características:
 
 | Fabricante | Procesador | RAM | Sistema Operativo | Edición |
@@ -46,9 +43,11 @@ Por hacer:
 * Aprende sobre [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
 
 ## Autor
+
 * [Noelia Arroyo Castaño](https://github.com/narroyoc96)
 
 ## Licencia
+
 ![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/licencia.png)
 
 _Puedes usar todo lo que necesites, siempre y cuando reconozcas la autoría.  
