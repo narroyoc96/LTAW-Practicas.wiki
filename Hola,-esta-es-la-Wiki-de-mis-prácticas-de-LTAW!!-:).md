@@ -1,27 +1,23 @@
 ![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/portada_libros.jpg)
 
-
-
 Por hacer:
 
 * índice de contenido: Enlaces a las diferentes secciones de la página principal
 
-* Descripción técnica del equipo que estas usando para la realización de las prácticas: hardware, S.O, periféricos...
-* Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación (Ej. Yo en mis documentaciones utilizo la licencia libre CC-BY-SA)
 
 ## Índice
    * [Curriculum Vitae](##CurriculumVitae)
    * [Equipo](##Equipo)
    * [Enlaces](##Enlaces)
+   * [Autor](##Autor)
    * [Licencia](##Licencia)
 
-##Curriculum Vitae
+## Curriculum Vitae
    * DATOS PERSONALES
      * **Nombre**: Noelia Arroyo
      * **Dirección**: Plaza Mayor, 2
      * **Teléfono**: 123456789
-     * **email**: noelia@plazamayor.com
+     * **Email**: noelia@plazamayor.com
 
    * FORMACIÓN ACADÉMICA
      * Actualmente cursando Grado en Ingeniería de Sistemas Audiovisuales y Multimedia.
@@ -35,16 +31,26 @@ Por hacer:
        * [Instagram](https://www.instagram.com/?hl=es)
        
 
-##Equipo
+## Equipo
    El equipo con el que he realizado todas mis prácticas tiene las siguientes características:
 
 | Fabricante | Procesador | RAM | Sistema Operativo | Edición |
 |------------|------------|-----|-------------------|---------|
 |    HP Pavilion | Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz   2.81 GHz           | 12 Gb | 64 bits  | Windows 10 Home |
 
-##Enlaces
+## Enlaces
+* [Universidad Rey Juan Carlos](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+* Github de mi profesor de la asignatura: [Obijuan](https://github.com/Obijuan)
+* Temas de la asignatura: [Sesiones](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
+* Aprende sobre [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
 
+## Autor
+* [Noelia Arroyo Castaño](https://github.com/narroyoc96)
 
-##Licencia
+## Licencia
+![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/licencia.png)
+
+_Puedes usar todo lo que necesites, siempre y cuando reconozcas la autoría. TSi tienes alguna duda puedes consultarla aquí: [LICENCIA](https://creativecommons.org/licenses/by-sa/4.0/)_
 
 
