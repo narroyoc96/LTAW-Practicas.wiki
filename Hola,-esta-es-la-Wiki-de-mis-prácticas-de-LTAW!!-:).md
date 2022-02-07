@@ -4,7 +4,6 @@
 
 Por hacer:
 
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 * índice de contenido: Enlaces a las diferentes secciones de la página principal
 * Breve CV sobre ti, con enlaces a las redes sociales.
 * Descripción técnica del equipo que estas usando para la realización de las prácticas: hardware, S.O, periféricos...
@@ -18,6 +17,23 @@ Por hacer:
    * Enlace a Licencia
 
 ## Currículum Vitae (CV)
+   * DATOS PERSONALES
+     * **Nombre**: Noelia Arroyo
+     * **Dirección**: Plaza Mayor, 2
+     * **Teléfono**: 123456789
+     * **email**: noelia@plazamayor.com
+
+   * FORMACIÓN ACADÉMICA
+     * Actualmente cursando Grado en Ingeniería de Sistemas Audiovisuales y Multimedia.
+     * 2015-2017: Grado Superior en Sistemas de Telecomunicaciones e Informáticos.
+
+   * OTROS DATOS DE INTERÉS
+     * Carnet de conducir: B
+     * Vehículo propio
+     * Mis redes sociales:
+       * [Linkedin](https://www.linkedin.com/in/noelia-arroyo-casta%C3%B1o-7ab358165/) 
+       * [Instagram](https://www.instagram.com/?hl=es)
+       
 
 ## Equipo 
 
