@@ -1,13 +1,13 @@
 ![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/portada_libros.jpg)
 
 ## Índice
-   * [Curriculum Vitae](## CurriculumVitae)
+   * [Curriculum Vitae](#CurriculumVitae)
    * [Equipo](## Equipo)
    * [Enlaces](## Enlaces)
    * [Autor](## Autor)
    * [Licencia](## Licencia)
 
-## Curriculum Vitae
+# Curriculum Vitae
 
    * DATOS PERSONALES
      * **Nombre**: Noelia Arroyo
