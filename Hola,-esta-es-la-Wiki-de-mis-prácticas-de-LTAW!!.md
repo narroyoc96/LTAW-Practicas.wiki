@@ -12,7 +12,7 @@ Por hacer:
    * [Autor](##Autor)
    * [Licencia](##Licencia)
 
-## Curriculum Vitae
+## Curriculum Vitae  
    * DATOS PERSONALES
      * **Nombre**: Noelia Arroyo
      * **Dirección**: Plaza Mayor, 2
