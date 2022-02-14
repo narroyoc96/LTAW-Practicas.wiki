@@ -1,4 +1,4 @@
-> [Página principal](https://github.com/narroyoc96/LTAW-Practicas)
+> [Página principal](https://github.com/narroyoc96/LTAW-Practicas/wiki)
 
 ## Repositorios de mis prácticas
 
