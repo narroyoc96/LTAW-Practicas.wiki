@@ -2,12 +2,12 @@
 ![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P1/im%C3%A1genes/portada_P1.jpg)
 
 # Índice
- * [Documentación técnica](#DOCUMENTACIÓN-TÉCNICA)
- * [Manual de Usuario](##MANUAL-DE-USUARIO)
+ * [Documentación técnica](#Documentación-técnica)
+ * [Manual de Usuario](#Manual-de-usuario)
 
-## DOCUMENTACIÓN TÉCNICA
+## Documentación técnica
  * **Servidor Web (Back-end)**
  * **Navegador (Front-end)**
  * **Mejoras**
 
-## MANUAL DE USUARIO
+## Manual de usuario
