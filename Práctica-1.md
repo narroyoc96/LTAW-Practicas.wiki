@@ -6,6 +6,8 @@
    * [Servidor Web](#Servidor-Web)
    * [Navegador (Front-End)](#Navegador)
  * [Manual de Usuario](#Manual-de-usuario)
+ * [Autor](#Autor)
+ * [Licencia](#Licencia)
 
 ## Documentación técnica
 ### Servidor Web
@@ -28,9 +30,18 @@ Hola!! Bienvenido a mi tienda de ropa online. Estos son los pasos que tienes que
 
 1. Instalar nodejs en tu ordenador
 2. Descargarte la carpeta P1 de este mismo repositorio (las carpetas S3 y wiki no te sirven para nada) para tener todos los archivos.
-3. Abrir el terminal, donde tendras que escribir: node tienda.html
+3. Abrir el terminal, donde tendrás que escribir: node tienda.html
 * Te saldrá este mensaje: _Servidor de la tienda escuchando en puerto: 9090_
 4. Abrir cualquier navegador, yo te recomiendo Mozilla Firefox, y escribir: localhost:9090
 5. ¡Ya estás dentro de mi tienda online! Ahora tan solo debes navegar por las distintas funcionalidades que tiene.
 
+## Autor
 
+* [Noelia Arroyo Castaño](https://github.com/narroyoc96)
+
+## Licencia
+
+![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/licencia.png)
+
+_Puedes usar todo lo que necesites, siempre y cuando reconozcas la autoría.  
+Si tienes alguna duda puedes consultarla aquí: [LICENCIA](https://creativecommons.org/licenses/by-sa/4.0/)_
