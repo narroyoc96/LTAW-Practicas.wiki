@@ -4,7 +4,7 @@
 # Índice
  * [Documentación técnica](#Documentación-técnica)
    * [Servidor Web](#Servidor-Web)
-   * [Navegador (Front-End)](#Navegador-(Front-End))
+   * [Navegador (Front-End)](#Navegador-(-Front-End-))
    * [Mejoras](#Mejoras)
  * [Manual de Usuario](#Manual-de-usuario)
 
