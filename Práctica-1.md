@@ -5,7 +5,6 @@
  * [Documentación técnica](#Documentación-técnica)
    * [Servidor Web](#Servidor-Web)
    * [Navegador (Front-End)](#Navegador)
-   * [Mejoras](#Mejoras)
  * [Manual de Usuario](#Manual-de-usuario)
 
 ## Documentación técnica
