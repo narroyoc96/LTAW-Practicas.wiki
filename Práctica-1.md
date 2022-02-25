@@ -24,6 +24,7 @@
 
 ### Navegador
 El front-end de la tienda, es una tienda de ropa, formado por una página principal _tienda.html_, la cual tiene su propio archivo css para así definir el estilo de la misma (_tienda.css_). Dentro de esta página principal hay cuatro productos, donde cada uno tiene su propio fichero html y un css común para todos (_articulos.css_). Además, tiene botones adicionales como el de inicio, sobre nosotros, servicios, contacto y aviso legal. Dichos botones tiene cada uno su propio fichero html y un fichero css en común (_estilo.css_).
+También hay un fichero para la página de error, tanto en html como css específico.
 
 ## Manual de usuario
 Hola!! Bienvenido a mi tienda de ropa online. Estos son los pasos que tienes que seguir para poder verla:
