@@ -9,7 +9,7 @@
  * [Manual de Usuario](#Manual-de-usuario)
 
 ## Documentación técnica
-###Servidor Web (Back-end)
+### Servidor Web (Back-end)
 
    El servidor web se ha implementado utilizando _nodejs_. Dicho servidor se encuentra en el archivo _tienda.js_. Además se lleva a cabo la siguiente estructura:
 
