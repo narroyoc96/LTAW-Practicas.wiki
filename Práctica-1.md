@@ -4,7 +4,7 @@
 # Índice
  * [Documentación técnica](#Documentación-técnica)
    * [Servidor Web](#Servidor-Web)
-   * [Navegador (Front-End)](#Navegador-(-Front-End-))
+   * [Navegador (Front-End)](#Navegador(Front-end))
    * [Mejoras](#Mejoras)
  * [Manual de Usuario](#Manual-de-usuario)
 
@@ -13,15 +13,16 @@
 
    El servidor web se ha implementado utilizando _nodejs_. Dicho servidor se encuentra en el archivo _tienda.js_. Además se lleva a cabo la siguiente estructura:
 
-    * Implementación de los módulos: url, http y fs.
-    * Declaración del puerto 9090 donde escucha el servidor.
-    * El servidor ha sido creado con createServer en función de retro llamada.
-    * Se analiza el recurso que el cliente solicita, donde se comprueba su extensión  y así poder asignarle el mime correspondiente. Además, estos datos son mostrados por pantalla.
-    * Con _fs.readFile_ se lleva a cabo la lectura asíncrona de los ficheros, donde devuelve 404 Not Found si no encuentra la página o 200 OK si la recibe, para esto se utiliza _res.writeHead()_
-    * Activamos el servidor con _server.listen(PUERTO)_.
+ * Implementación de los módulos: url, http y fs.
+ * Declaración del puerto 9090 donde escucha el servidor.
+ * El servidor ha sido creado con createServer en función de retro llamada.
+ * Se analiza el recurso que el cliente solicita, donde se comprueba su extensión  y así poder asignarle el mime correspondiente. Además, estos datos son mostrados por pantalla.
+ * Con _fs.readFile_ se lleva a cabo la lectura asíncrona de los ficheros, donde devuelve 404 Not Found si no encuentra la página o 200 OK si la recibe, para esto se utiliza _res.writeHead()_
+ * Activamos el servidor con _server.listen(PUERTO)_.
 
 
 ### Navegador (Front-end)
+El front-end de la tienda, es una tienda de ropa, formado por una página principal _tienda.html_, la cual tiene su propio archivo css para así definir el estilo de la misma (_tienda.css_). Dentro de esta página principal hay cuatro productos, donde cada uno tiene su propio fichero html y un css común para todos (articulos.css).
 
 ### Mejoras
 
