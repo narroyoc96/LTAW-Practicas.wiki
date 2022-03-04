@@ -31,10 +31,21 @@ Hola!! Bienvenido a mi tienda de ropa online. Estos son los pasos que tienes que
 
 1. Instalar nodejs en tu ordenador
 2. Descargarte la carpeta P1 de este mismo repositorio (las carpetas S3 y wiki no te sirven para nada) para tener todos los archivos.
-3. Abrir el terminal, donde tendrás que escribir: node tienda.html
+3. Abrir el terminal, donde tendrás que escribir: node tienda.js
 > Te saldrá este mensaje: _Servidor de la tienda escuchando en puerto: 9090_
 4. Abrir cualquier navegador, yo te recomiendo Mozilla Firefox, y escribir: localhost:9090
-5. ¡Ya estás dentro de mi tienda online! Ahora tan solo debes navegar por las distintas funcionalidades que tiene.
+5. ¡Ya estás dentro de mi tienda online! Ahora tan solo debes navegar por las distintas funcionalidades que tiene. Dichas funcionalidades son:
+   * Hay cuatro productos a elegir:
+     * Camisetas
+     * Pantalones
+     * Vestidos
+     * Bolsos
+   * Eliges un articulo, y automáticamente pasas a la página que contiene esos articulos que buscas.
+   * En cada una de las páginas tienes acceso a:
+     1. Volver a la página principal, pulsando en el botón Inicio de la barra de arriba o pulsando sobre la imagen de la cabecera.
+     2. Saber sobre nosotros, el servicio que ofrecemos, nuestro contacto e información sobre aviso legal.
+     3. Puedes navegar para ver los diferentes articulos de cada tipo, PERO si pinchas en el botón de compra, te aparecerá una página de error.
+   > Actualmente estamos teniendo un problema con la opción de compra, si quiere algún producto, tan solo debe ponerse en contacto a través de las redes sociales.
 
 ## Autor
 
