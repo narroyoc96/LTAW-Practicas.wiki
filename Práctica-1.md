@@ -44,8 +44,8 @@ Hola!! Bienvenido a mi tienda de ropa online. Estos son los pasos que tienes que
    * En cada una de las páginas tienes acceso a:
      1. Volver a la página principal, pulsando en el botón Inicio de la barra de arriba o pulsando sobre la imagen de la cabecera.
      2. Saber sobre nosotros, el servicio que ofrecemos, nuestro contacto e información sobre aviso legal.
-     3. Puedes navegar para ver los diferentes articulos de cada tipo, PERO si pinchas en el botón de compra, te aparecerá una página de error.
-   > Actualmente estamos teniendo un problema con la opción de compra, si quiere algún producto, tan solo debe ponerse en contacto a través de las redes sociales.
+     3. Puedes navegar para ver los diferentes articulos de cada tipo, **PERO** si pinchas en el botón de compra, te aparecerá una página de error.
+         > Actualmente estamos teniendo un problema con la opción de compra, si quiere algún producto, tan solo debe ponerse en contacto a través de las redes sociales.
 
 ## Autor
 
