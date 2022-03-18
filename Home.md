@@ -1,47 +1,51 @@
 
-![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P0/Wiki/portada_libros.jpg)
+![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P1/wiki/im%C3%A1genes/portada_P2.jpg)
 
 # Índice
-   * [Curriculum Vitae](#Curriculum-Vitae)
-   * [Equipo](#Equipo)
-   * [Enlaces](#Enlaces)
-   * [Autor](#Autor)
-   * [Licencia](#Licencia)
+ * [Documentación técnica](#Documentación-técnica)
+   * [Servidor Web](#Servidor-Web)
+   * [Navegador (Front-End)](#Navegador)
+ * [Manual de Usuario](#Manual-de-usuario)
+ * [Autor](#Autor)
+ * [Licencia](#Licencia)
 
-## Curriculum Vitae
+## Documentación técnica
+### Servidor Web
 
-   * DATOS PERSONALES
-     * **Nombre**: Noelia Arroyo
-     * **Dirección**: Plaza Mayor, 2
-     * **Teléfono**: 123456789
-     * **Email**: noelia@plazamayor.com
+   El servidor web se ha implementado utilizando _nodejs_. Dicho servidor se encuentra en el archivo _tienda.js_. Además se lleva a cabo la siguiente estructura:
 
-   * FORMACIÓN ACADÉMICA
-     * Actualmente cursando Grado en Ingeniería de Sistemas Audiovisuales y Multimedia.
-     * 2015-2017: Grado Superior en Sistemas de Telecomunicaciones e Informáticos.
+ * Implementación de los módulos: url, http y fs.
+ * Declaración del puerto 9090 donde escucha el servidor.
+ * El servidor ha sido creado con createServer en función de retro llamada.
+ * Se analiza el recurso que el cliente solicita, donde se comprueba su extensión  y así poder asignarle el mime correspondiente. Además, estos datos son mostrados por pantalla.
+ * Con _fs.readFile_ se lleva a cabo la lectura asíncrona de los ficheros, donde devuelve 404 Not Found si no encuentra la página o 200 OK si la recibe, para esto se utiliza _res.writeHead()_
+ * Activamos el servidor con _server.listen(PUERTO)_.
 
-   * OTROS DATOS DE INTERÉS
-     * Carnet de conducir: B
-     * Vehículo propio
-     * Mis redes sociales:
-       * [Linkedin](https://www.linkedin.com/in/noelia-arroyo-casta%C3%B1o-7ab358165/) 
-       * [Instagram](https://www.instagram.com/?hl=es)
-       
 
-## Equipo
+### Navegador
+El front-end de la tienda, es una tienda de ropa, formado por una página principal _tienda.html_, la cual tiene su propio archivo css para así definir el estilo de la misma (_tienda.css_). Dentro de esta página principal hay cuatro productos, donde cada uno tiene su propio fichero html y un css común para todos (_articulos.css_). Además, tiene botones adicionales como el de inicio, sobre nosotros, servicios, contacto y aviso legal. Dichos botones tiene cada uno su propio fichero html y un fichero css en común (_estilo.css_).
+También hay un fichero para la página de error, tanto en html como css específico.
 
-   El equipo con el que he realizado todas mis prácticas tiene las siguientes características:
+## Manual de usuario
+Hola!! Bienvenido a mi tienda de ropa online. Estos son los pasos que tienes que seguir para poder verla:
 
-| Fabricante | Procesador | RAM | Sistema Operativo | Edición |
-|------------|------------|-----|-------------------|---------|
-|    HP Pavilion | Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz   2.81 GHz           | 12 Gb | 64 bits  | Windows 10 Home |
-
-## Enlaces
-* [Universidad Rey Juan Carlos](https://www.urjc.es/)
-* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
-* Github de mi profesor de la asignatura: [Obijuan](https://github.com/Obijuan)
-* Temas de la asignatura: [Sesiones](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
-* Aprende sobre [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
+1. Instalar nodejs en tu ordenador
+2. Descargarte la carpeta P1 de este mismo repositorio (las carpetas S3 y wiki no te sirven para nada) para tener todos los archivos.
+3. Abrir el terminal, donde tendrás que escribir: node tienda.js
+> Te saldrá este mensaje: _Servidor de la tienda escuchando en puerto: 9090_
+4. Abrir cualquier navegador, yo te recomiendo Mozilla Firefox, y escribir: localhost:9090
+5. ¡Ya estás dentro de mi tienda online! Ahora tan solo debes navegar por las distintas funcionalidades que tiene. Dichas funcionalidades son:
+   * Hay cuatro productos a elegir:
+     * Camisetas
+     * Pantalones
+     * Vestidos
+     * Bolsos
+   * Eliges un articulo, y automáticamente pasas a la página que contiene esos articulos que buscas.
+   * En cada una de las páginas tienes acceso a:
+     1. Volver a la página principal, pulsando en el botón Inicio de la barra de arriba o pulsando sobre la imagen de la cabecera.
+     2. Saber sobre nosotros, el servicio que ofrecemos, nuestro contacto e información sobre aviso legal.
+     3. Puedes navegar para ver los diferentes articulos de cada tipo, **PERO** si pinchas en el botón de compra, te aparecerá una página de error.
+         > Actualmente estamos teniendo un problema con la opción de compra, si quiere algún producto, tan solo debe ponerse en contacto a través de las redes sociales.
 
 ## Autor
 
@@ -53,5 +57,3 @@
 
 _Puedes usar todo lo que necesites, siempre y cuando reconozcas la autoría.  
 Si tienes alguna duda puedes consultarla aquí: [LICENCIA](https://creativecommons.org/licenses/by-sa/4.0/)_
-
-
