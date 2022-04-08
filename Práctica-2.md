@@ -30,7 +30,28 @@ El front-end de la tienda, es una tienda de ropa, formado por una página princi
   * Tras realizar una compra se actualiza el control de stock de los productos
 
 ## Manual de usuario
+Hola!! Bienvenido a mi tienda de ropa online. Estos son los pasos que tienes que seguir para poder verla:
 
+1. Instalar nodejs en tu ordenador
+2. Descargarte la carpeta P2 de este mismo repositorio (las carpetas S4, S5, S6 y wiki no te sirven para nada) para tener todos los archivos.
+3. Abrir el terminal, donde tendrás que escribir: node tienda.js
+> Te saldrá este mensaje: _Servidor de la tienda escuchando en puerto: 9090_
+4. Abrir cualquier navegador, yo te recomiendo Mozilla Firefox, y escribir: localhost:9090
+5. ¡Ya estás dentro de mi tienda online! Ahora tan solo debes navegar por las distintas funcionalidades que tiene.
+
+Dichas funcionalidades son:
+   * Hay cuatro productos a elegir:
+     * Camisetas
+     * Pantalones
+     * Vestidos
+     * Bolsos
+   * Eliges un articulo, y automáticamente pasas a la página que contiene esos artículos que buscas.
+   * En cada una de las páginas tienes acceso a:
+     1. Volver a la página principal, pulsando en el botón Inicio de la barra de arriba.
+     2. Saber sobre nosotros, el servicio que ofrecemos, nuestro contacto e información sobre aviso legal.
+     3. Puedes navegar para ver los diferentes artículos de cada tipo,  si pinchas en el botón de cesta, automáticamente se te añadirá dicho artículo a la cesta.
+6. Debes saber que para poder comprar en mi tienda de ropa online primero debes estar registrado. Si no te registras no te aparecerá el botón de carrito y por lo tanto no podrás finalizar el pedido.
+> Actualmente en la tienda online sólo estan registrados dos usuarios, los cuales son root y narroyoc. Donde sus contraseñas son el mismo nombre de usuario respectivamente.
 
 ## Autor
 
