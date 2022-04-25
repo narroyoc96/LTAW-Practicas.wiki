@@ -35,10 +35,31 @@ Se analiza el mensaje recibido, si empieza por "/" se enviará un mensaje de res
 Si el mensaje no empieza por "/" se envía al resto de usuarios.
 
 #### Cliente
+En la parte del cliente hemos obtenido los elementos de la interfaz, hemos declarado la variable _audio_ con el sonido que se reproducirá cada vez que llegue un mensaje y la variable _user_, que es el nombre del usuario que está en el chat, por defecto si no se introduce ningún nombre es 'Anónimo'.
+
+Después creamos el websocket, recibimos el mensaje, lo muestra por pantalla y ejecuta el sonido. Al pulsa intro, se envía mensaje al servidor y el mensaje actual se borra del display para seguir mandando mensajes.
 
 ### Front End
+Está formado por los archivos _chat.html_ y _chat.css_, este último define el estilo del archivo html. El archivo html está dividido en:
+ * Cabecera (**head**) la cual contiene:
+  * Formato de texto
+  * Hoja de estilo css
+  * Diferentes fuentes utilizadas para el chat
+  * El título
+  * La biblioteca socket.io
+  * El fichero javascript del cliente (_chat-client.js_)
+
+ * Cuerpo (**body**) la cual contiene:
+  * Título del chat
+  * Caja de texto para escribir el nombre de usuario
+  * Caja de texto para escribir los mensajes
+  * El display que se encarga de mostrar los mensajes recibidos
 
 ### Mejoras
+Como mejoras se han introducido:
+ 1. Sonido cada vez que se recibe un mensaje
+ 2. Los usuarios pueden tener su propio nombre de usuario
+ 3. Funcionalidad de 'Usuario X está escribiendo..'
 
 ## Manual de usuario
 
