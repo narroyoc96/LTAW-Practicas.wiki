@@ -30,7 +30,7 @@ Se analiza el mensaje recibido, si empieza por "/" se enviará un mensaje de res
  * /hello: El servidor nos devolverá el saludo 
  * /date: Nos devolverá la fecha
 
- `NOTA: si no se introducen ninguno de estos comandos, se enviará este mensaje: _Comando no reconocido, escribe /help para que te muestre los comandos permitidos en este chat_`
+> NOTA: si no se introducen ninguno de estos comandos, se enviará este mensaje: _Comando no reconocido, escribe /help para que te muestre los comandos permitidos en este chat_
      
 Si el mensaje no empieza por "/" se envía al resto de usuarios.
 
