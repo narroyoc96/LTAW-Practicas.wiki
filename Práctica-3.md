@@ -42,18 +42,18 @@ Después creamos el websocket, recibimos el mensaje, lo muestra por pantalla y e
 ### Front End
 Está formado por los archivos _chat.html_ y _chat.css_, este último define el estilo del archivo html. El archivo html está dividido en:
  * Cabecera (**head**) la cual contiene:
-  * Formato de texto
-  * Hoja de estilo css
-  * Diferentes fuentes utilizadas para el chat
-  * El título
-  * La biblioteca socket.io
-  * El fichero javascript del cliente (_chat-client.js_)
+   * Formato de texto
+   * Hoja de estilo css
+   * Diferentes fuentes utilizadas para el chat
+   * El título
+   * La biblioteca socket.io
+   * El fichero javascript del cliente (_chat-client.js_)
 
  * Cuerpo (**body**) la cual contiene:
-  * Título del chat
-  * Caja de texto para escribir el nombre de usuario
-  * Caja de texto para escribir los mensajes
-  * El display que se encarga de mostrar los mensajes recibidos
+   * Título del chat
+   * Caja de texto para escribir el nombre de usuario
+   * Caja de texto para escribir los mensajes
+   * El display que se encarga de mostrar los mensajes recibidos
 
 ### Mejoras
 Como mejoras se han introducido:
