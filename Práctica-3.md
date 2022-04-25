@@ -2,12 +2,45 @@
 
 # Índice
  * [Documentación técnica](#Documentación-técnica)
-   * [Servidor Web](#Servidor-Web)
-   * [Navegador (Front-End)](#Navegador)
-   * [Mejoras](#Mejora)
+   * [Back End](#Back-End)
+   * [Front End](#Front-End)
+   * [Mejoras](#Mejoras)
  * [Manual de Usuario](#Manual-de-usuario)
  * [Autor](#Autor)
  * [Licencia](#Licencia)
+
+## Documentación técnica
+En esta práctica hemos realizado un Mini-Chat, para dicha práctica hemos implementado un servidor(**chat-server.js**), un cliente(**chat-client.js**), la página donde visualizamos el chat(**chat.html**) y el diseño de la misma(**chat.css**).
+
+### Back End
+    * Servidor
+      Dentro del servidor importamos las siguientes dependencias:
+       * http
+       * express
+       * colors
+       * socket.io
+
+      Declaramos el puerto donde escucha dicho servidor, en este caso, el puerto 9090. Además, declaramos las variables de los mensajes de respuesta del servidor y del contador de usuario. Creamos el servidor websockets y definimos los puertos de entrada a la aplicación web.
+
+      Si se conecta un nuevo usuario se suma uno al contador de usuarios creado y se envía un mensaje de bienvenida al usuario que entra en el chat por primera vez, mientras que se envía un mensaje al resto de usuarios conectados informandoles de que hay un nuevo usuario en el chat.
+
+      Se analiza el mensaje recibido, si empieza por "/" se enviará un mensaje de respuesta solo al usuario que introdujo ese comando especial, los comandos especiales son:
+       * /help: Mostrará una lista con todos los comandos soportados
+       * /list: Devolverá el número de usuarios conectados 
+       * /hello: El servidor nos devolverá el saludo 
+       * /date: Nos devolverá la fecha
+
+          `NOTA: si no se introducen ninguno de estos comandos, se enviará este mensaje: _Comando no reconocido, escribe /help para que te muestre los 
+          comandos permitidos en este chat_`
+     
+      Si el mensaje no empieza por "/" se envía al resto de usuarios.
+
+    * Cliente
+### Front End
+
+### Mejoras
+
+## Manual de usuario
 
 ## Autor
 
