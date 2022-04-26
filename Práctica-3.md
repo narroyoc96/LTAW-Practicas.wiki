@@ -69,10 +69,10 @@ Para poder chatear tienes que seguir los pasos que te indico a continuación:
 > NOTA: La carpeta S8, S9 y wiki no te sirven para nada, puedes eliminarlas.
 
 2. Antes de la puesta en marcha, introduce en la máquina de comandos la ruta donde se encuentran los archivos descargados,  instala los siguientes paquetes de node:
- * npm i websocket
- * npm i express
- * npm i socket.io
- * npm i colors
+  * npm i websocket
+  * npm i express
+  * npm i socket.io
+  * npm i colors
 
 3. En ese mismo terminal, ejecutas: _node chat-server.js_
    Con eso se inicia el servidor de la aplicación chat.
@@ -82,10 +82,24 @@ Para poder chatear tienes que seguir los pasos que te indico a continuación:
 5. Debería aparecerte en la pantalla, lo siguiente:
 ![]()
 
-6. Pincha en **ACCEDER AL CHAT** y ya estarás dentro del chat para poder chatear con todos los integrantes que estén dentro del chat. 
+6. Pincha en **ACCESO AL CHAT** y ya estarías dentro del chat donde podrás chatear con todos los usuarios que estén dentro del chat. 
 
+7. INFORMACIÓN ADICIONAL
+   * Abre tantos navegadores como usuarios quieras que estén en el chat
+   * Puedes elegir el nombre de usuario que quieras, se guarda si pulsas **ENTER**. Si no escribes ningún nombre, por defecto se asigna _Anónimo_.
+   * Escribe todos los mensajes que quieras, se enviarán cuando pulses **ENTER**. Los mensajes se envían a todos los usuarios conectados en el chat. Además,suena un sonido cada vez que se envía un mensaje.
+   * Puedes utilizar los recursos especiales integrados en el chat, escribiendo en la caja de mensajes:
+      * /help: Mostrará una lista con todos los comandos soportados
+      * /list: Devolverá el número de usuarios conectados 
+      * /hello: El servidor nos devolverá el saludo 
+      * /date: Nos devolverá la fecha
 
+   * El chat también te notificará de:
+      * Las nuevas conexiones de usuarios
+      * Los usuarios que abandonen el chat
+      * Cada vez que un usuario esté escribiendo
 
+8. Con todo esto, puedes empezar a chatear. **¡DISFRUTA!**
 
 ## Autor
 
