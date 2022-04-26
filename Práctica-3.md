@@ -90,7 +90,7 @@ Para poder chatear tienes que seguir los pasos que te indico a continuación:
 7. INFORMACIÓN ADICIONAL
    * Abre tantos navegadores como usuarios quieras que estén en el chat
    * Puedes elegir el nombre de usuario que quieras, se guarda si pulsas **ENTER**. Si no escribes ningún nombre, por defecto se asigna _Anónimo_.
-   * Escribe todos los mensajes que quieras, se enviarán cuando pulses **ENTER**. Los mensajes se envían a todos los usuarios conectados en el chat. Además,suena un sonido cada vez que se envía un mensaje.
+   * Escribe todos los mensajes que quieras, se enviarán cuando pulses **ENTER**. Los mensajes se envían a todos los usuarios conectados en el chat. Además, suena un sonido cada vez que se envía un mensaje.
    * Puedes utilizar los recursos especiales integrados en el chat, escribiendo en la caja de mensajes:
       * /help: Mostrará una lista con todos los comandos soportados
       * /list: Devolverá el número de usuarios conectados 
@@ -102,8 +102,11 @@ Para poder chatear tienes que seguir los pasos que te indico a continuación:
       * Los usuarios que abandonen el chat
       * Cada vez que un usuario esté escribiendo
 
-8. Con todo esto, puedes empezar a chatear. **¡DISFRUTA!**
+8. Aquí te dejo una animación para que veas como puedes chatear, no te olvides de los primeros pasos.. (Yo utilizo Visual Studio Code para arrancar todos mis programas)
 
+![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P3/wiki/animacion.gif?raw=true)
+
+> Con todo esto, puedes empezar a chatear. **¡DISFRUTA!**
 
 ## Autor
 
