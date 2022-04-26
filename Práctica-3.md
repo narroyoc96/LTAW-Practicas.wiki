@@ -80,9 +80,12 @@ Para poder chatear tienes que seguir los pasos que te indico a continuación:
 4. Abre un navegador, yo te recomiendo Mozilla Firefox, e introduce la dirección: _localhost:9090_
 
 5. Debería aparecerte en la pantalla, lo siguiente:
+
 ![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P3/wiki/inicio.png?raw=true)
 
-6. Pincha en **ACCESO AL CHAT** y ya estarías dentro del chat donde podrás chatear con todos los usuarios que estén dentro del chat. 
+6. Pincha en **ACCESO AL CHAT** y ya estarías dentro del chat donde podrás chatear con todos los usuarios que estén dentro del chat.
+
+![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P3/wiki/chat.png?raw=true)
 
 7. INFORMACIÓN ADICIONAL
    * Abre tantos navegadores como usuarios quieras que estén en el chat
@@ -100,6 +103,7 @@ Para poder chatear tienes que seguir los pasos que te indico a continuación:
       * Cada vez que un usuario esté escribiendo
 
 8. Con todo esto, puedes empezar a chatear. **¡DISFRUTA!**
+
 
 ## Autor
 
