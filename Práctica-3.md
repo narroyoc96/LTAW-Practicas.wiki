@@ -77,6 +77,10 @@ Para poder chatear tienes que seguir los pasos que te indico a continuación:
 3. En ese mismo terminal, ejecutas: _node chat-server.js_
    Con eso se inicia el servidor de la aplicación chat.
 
+   > NOTA: Yo utilizo Visual Studio Code para ejecutar todos mis proyectos, tiene terminal integrado. A continuación, te muestro una animación de como ejecutar los pasos 2 y 3.
+
+     ![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P3/wiki/inicio.gif?raw=true)
+
 4. Abre un navegador, yo te recomiendo Mozilla Firefox, e introduce la dirección: _localhost:9090_
 
 5. Debería aparecerte en la pantalla, lo siguiente:
@@ -102,11 +106,12 @@ Para poder chatear tienes que seguir los pasos que te indico a continuación:
       * Los usuarios que abandonen el chat
       * Cada vez que un usuario esté escribiendo
 
-8. Aquí te dejo una animación para que veas como puedes chatear, no te olvides de los primeros pasos.. (Yo utilizo Visual Studio Code para arrancar todos mis programas)
+8. Aquí te dejo una animación para que veas como puedes chatear, no te olvides de los primeros pasos.. 
 
 ![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P3/wiki/animacion.gif?raw=true)
 
 > Con todo esto, puedes empezar a chatear. **¡DISFRUTA!**
+> IMPORTANTE: ¡No te olvides de seguirme en mis redes sociales! :)
 
 ## Autor
 
