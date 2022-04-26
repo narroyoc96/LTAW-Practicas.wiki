@@ -62,6 +62,30 @@ Como mejoras se han introducido:
  3. Funcionalidad de 'Usuario X está escribiendo..'
 
 ## Manual de usuario
+¡Hola! Bienvenid@ al Chat :)
+
+Para poder chatear tienes que seguir los pasos que te indico a continuación:
+1. Descargarte de mi repositorio la carpeta P3 donde encontraras todos los archivos necesarios para la implementación del chat. 
+> NOTA: La carpeta S8, S9 y wiki no te sirven para nada, puedes eliminarlas.
+
+2. Antes de la puesta en marcha, introduce en la máquina de comandos la ruta donde se encuentran los archivos descargados,  instala los siguientes paquetes de node:
+ * npm i websocket
+ * npm i express
+ * npm i socket.io
+ * npm i colors
+
+3. En ese mismo terminal, ejecutas: _node chat-server.js_
+   Con eso se inicia el servidor de la aplicación chat.
+
+4. Abre un navegador, yo te recomiendo Mozilla Firefox, e introduce la dirección: _localhost:9090_
+
+5. Debería aparecerte en la pantalla, lo siguiente:
+![]()
+
+6. Pincha en **ACCEDER AL CHAT** y ya estarás dentro del chat para poder chatear con todos los integrantes que estén dentro del chat. 
+
+
+
 
 ## Autor
 
