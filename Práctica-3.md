@@ -69,10 +69,10 @@ Para poder chatear tienes que seguir los pasos que te indico a continuación:
 > NOTA: La carpeta S8, S9 y wiki no te sirven para nada, puedes eliminarlas.
 
 2. Antes de la puesta en marcha, introduce en la máquina de comandos la ruta donde se encuentran los archivos descargados,  instala los siguientes paquetes de node:
-  * npm i websocket
-  * npm i express
-  * npm i socket.io
-  * npm i colors
+    * npm i websocket
+    * npm i express
+    * npm i socket.io
+    * npm i colors
 
 3. En ese mismo terminal, ejecutas: _node chat-server.js_
    Con eso se inicia el servidor de la aplicación chat.
