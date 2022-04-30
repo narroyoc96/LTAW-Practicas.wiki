@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P4/wiki/portada_P4.jpg?raw=true)
 
 # Índice
  * [Documentación técnica](#Documentación-técnica)
@@ -18,9 +18,9 @@ En esta práctica hemos realizado un Server-Chat con electron, el cual está for
 
 La aplicación se divide en dos procesos:
 1. PROCESO PRINCIPAL
-   * **_main.js_** se encarga de arrancar la aplicación, así como de lanzar los navegadores y gestionar los procesos de renderizado.
+  * **_main.js_** se encarga de arrancar la aplicación, así como de lanzar los navegadores y gestionar los procesos de renderizado.
 Partimos del servidor que creamos en la P3, el archivo **_chat-server.js_**  en el que se le añade lo siguiente:
-    * Importamos las nuevas dependencias necesarias:
+ * Importamos las nuevas dependencias necesarias:
      * electron
      * ip 
      * process
@@ -35,51 +35,71 @@ Partimos del servidor que creamos en la P3, el archivo **_chat-server.js_**  en 
      * Arquitectura
      * Plataforma
      * Directorio
-     * ip
+     * IP
      * Archivo _chat.html_ para mostrar la url en la interfaz
 
   * Enviamos toda esta información al proceso de renderizado para que lo muestre en la interfaz gráfica.
   * Recibimos los mensajes del renderizador, gracias a _electron.ipcMain.handle_
      
 2. PROCESO DE RENDERIZADO
+  * **_index.js_** en este archivo se cargan los módulos de electron y qrcode, se obtienen los valores enviados de todo el proceso principal con el comando _ipc.Renderer.on()_. Además, genera el código QR de la url mediante el comando _toDataURL()_. Y con el comando _ipcRenderer.invoke()_ enviamos un mensaje al proceso principal cada vez que pulsamos el bóton de mensaje de prueba.
 
+  * **_index.html_** está formado por:
+     * Cabecera (Head) compuesta:
+        * Formato de texto
+        * Compatibilidad con diferentes dispositivos
+        * Código de seguridad
+        * Link con su hoja de estilo CSS
+        * Fichero JavaScript que corresponde al cliente --> _index.js_
+        * Título
 
+     * Cuerpo (Body) compuesto:
+        * Información del sistema
+        * Usuarios conectados
+        * Dirección IP de la conexión de la app
+        * Código QR asociado la IP de la app
+        * Botón para enviar mensaje de prueba a todos los usuarios
+        * Display donde se visualizan todos los mensajes del chat
 
-
-
+### Mejoras
+ * Mostramos más información del sistema.
+ * Código QR en la interfaz gráfica de la URL de conexión.
 
 
 ## Manual de usuario
 ¡Hola! Bienvenid@ al Chat :)
 
 Para poder chatear tienes que seguir los pasos que te indico a continuación:
-1. Descargarte de mi repositorio la carpeta P3 donde encontraras todos los archivos necesarios para la implementación del chat. 
-> NOTA: La carpeta S8, S9 y wiki no te sirven para nada, puedes eliminarlas.
+1. Descargarte de mi repositorio la carpeta P4 donde encontraras todos los archivos necesarios para la implementación del chat. 
+> NOTA: La carpeta S10 y wiki no te sirven para nada, puedes eliminarlas.
 
 2. Antes de la puesta en marcha, introduce en la máquina de comandos la ruta donde se encuentran los archivos descargados,  instala los siguientes paquetes de node:
     * npm i websocket
     * npm i express
     * npm i socket.io
     * npm i colors
+    * npm i electron
+    * npm i ip
+    * npm i process
 
-3. En ese mismo terminal, ejecutas: _node chat-server.js_
-   Con eso se inicia el servidor de la aplicación chat.
+3. En ese mismo terminal, ejecutas: _npm start_
+   Con eso se inicia el servidor de nuestro servidor de la aplicación chat, tal y como se realizó en el chat anterior, se encuentra en la carpeta P3 de mi repositorio. Además, también se nos abrirá la aplicación electron, donde se podrá observar toda la información del sistemas, así como las versiones, la direccion IP, el numero de usuarios conectados y todos los mensajes que se envien los usuarios conectados dentro del chat.
 
-   > NOTA: Yo utilizo Visual Studio Code para ejecutar todos mis proyectos, tiene terminal integrado. A continuación, te muestro una animación de como ejecutar los pasos 2 y 3.
+4. Debería aparecerte en la pantalla, lo siguiente:
 
-     ![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P3/wiki/inicio.gif?raw=true)
+![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P4/wiki/electron.PNG?raw=true)
 
-4. Abre un navegador, yo te recomiendo Mozilla Firefox, e introduce la dirección: _localhost:9090_
+5. Abre un navegador, yo te recomiendo Mozilla Firefox, e introduce la dirección: _localhost:9090_
 
-5. Debería aparecerte en la pantalla, lo siguiente:
+6. Debería aparecerte en la pantalla, lo siguiente:
 
 ![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P3/wiki/inicio.png?raw=true)
 
-6. Pincha en **ACCESO AL CHAT** y ya estarías dentro del chat donde podrás chatear con todos los usuarios que estén dentro del chat.
+7. Pincha en **ACCESO AL CHAT** y ya estarías dentro del chat donde podrás chatear con todos los usuarios que estén dentro del chat.
 
 ![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P3/wiki/chat.png?raw=true)
 
-7. INFORMACIÓN ADICIONAL
+8. INFORMACIÓN ADICIONAL
    * Abre tantos navegadores como usuarios quieras que estén en el chat
    * Puedes elegir el nombre de usuario que quieras, se guarda si pulsas **ENTER**. Si no escribes ningún nombre, por defecto se asigna _Anónimo_.
    * Escribe todos los mensajes que quieras, se enviarán cuando pulses **ENTER**. Los mensajes se envían a todos los usuarios conectados en el chat. Además, suena un sonido cada vez que se envía un mensaje.
@@ -94,10 +114,7 @@ Para poder chatear tienes que seguir los pasos que te indico a continuación:
       * Los usuarios que abandonen el chat
       * Cada vez que un usuario esté escribiendo
 
-8. Aquí te dejo una animación para que veas como puedes chatear, no te olvides de los primeros pasos.. 
-
-![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P3/wiki/animacion.gif?raw=true)
-
+> NOTA:  Yo utilizo Visual Studio Code para ejecutar todos mis proyectos, tiene terminal integrado.
 > Con todo esto, puedes empezar a chatear. **¡DISFRUTA!**
 > IMPORTANTE: ¡No te olvides de seguirme en mis redes sociales! :)
 
