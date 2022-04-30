@@ -18,9 +18,9 @@ En esta práctica hemos realizado un Server-Chat con electron, el cual está for
 
 La aplicación se divide en dos procesos:
 1. PROCESO PRINCIPAL
- * **_main.js_** se encarga de arrancar la aplicación, así como de lanzar los navegadores y gestionar los procesos de renderizado.
+   * **_main.js_** se encarga de arrancar la aplicación, así como de lanzar los navegadores y gestionar los procesos de renderizado.
 Partimos del servidor que creamos en la P3, el archivo **_chat-server.js_**  en el que se le añade lo siguiente:
-  * Importamos las nuevas dependencias necesarias:
+    * Importamos las nuevas dependencias necesarias:
      * electron
      * ip 
      * process
@@ -36,7 +36,6 @@ Partimos del servidor que creamos en la P3, el archivo **_chat-server.js_**  en 
      * Plataforma
      * Directorio
      * ip
-     * qrcode
      * Archivo _chat.html_ para mostrar la url en la interfaz
 
   * Enviamos toda esta información al proceso de renderizado para que lo muestre en la interfaz gráfica.
