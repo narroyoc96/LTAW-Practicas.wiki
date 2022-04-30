@@ -1,4 +1,4 @@
-![](https://github.com/narroyoc96/LTAW-Practicas/raw/main/P3/wiki/portada_P3.jpg)
+![]()
 
 # Índice
  * [Documentación técnica](#Documentación-técnica)
@@ -18,29 +18,29 @@ En esta práctica hemos realizado un Server-Chat con electron, el cual está for
 
 La aplicación se divide en dos procesos:
 1. Proceso principal
-   * **_main.js_** se encarga de arrancar la aplicación, así como de lanzar los navegadores y gestionar los procesos de renderizado.
-    Partimos del servidor que creamos en la P3, el archivo **_chat-server.js_**  en el que se le añade lo siguiente:
-       * Importamos las nuevas dependencias necesarias:
-           * electron
-           * ip 
-           * process
-       * Creamos una variables para la ventana principal
-       * Creamos el punto de entrada donde se ejecuta la función ready cuando electron está listo
-       * Creamos la ventana principal y permitimos que tenga acceso al sistema
-       * Cargamos la interfaz gráfica en html (nuestro caso, archivo _index.html_)
-       * Obtenemos los elementos de la interfaz
-         * Versión code
-         * Versión chrome
-         * Versión electron
-         * Arquitectura
-         * Plataforma
-         * Directorio
-         * ip`
-         * qrcode
-         * Archivo _chat.html_ para mostrar la url en la interfaz
+* **_main.js_** se encarga de arrancar la aplicación, así como de lanzar los navegadores y gestionar los procesos de renderizado.
+Partimos del servidor que creamos en la P3, el archivo **_chat-server.js_**  en el que se le añade lo siguiente:
+ * Importamos las nuevas dependencias necesarias:
+  * electron
+  * ip 
+  * process
+ * Creamos una variables para la ventana principal
+ * Creamos el punto de entrada donde se ejecuta la función ready cuando electron está listo
+ * Creamos la ventana principal y permitimos que tenga acceso al sistema
+ * Cargamos la interfaz gráfica en html (nuestro caso, archivo _index.html_)
+  * Obtenemos los elementos de la interfaz
+   * Versión code
+   * Versión chrome
+   * Versión electron
+   * Arquitectura
+   * Plataforma
+   * Directorio
+   * ip
+   * qrcode
+   * Archivo _chat.html_ para mostrar la url en la interfaz
 
-       * Enviamos toda esta información al proceso de renderizado para que lo muestre en la interfaz gráfica.
-       * Recibimos los mensajes del renderizador, gracias a _electron.ipcMain.handle_
+ * Enviamos toda esta información al proceso de renderizado para que lo muestre en la interfaz gráfica.
+ * Recibimos los mensajes del renderizador, gracias a _electron.ipcMain.handle_
      
 2. Proceso de renderizado
 
