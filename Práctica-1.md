@@ -46,7 +46,7 @@ Hola!! Bienvenido a mi tienda de ropa online. Estos son los pasos que tienes que
      2. Saber sobre nosotros, el servicio que ofrecemos, nuestro contacto e información sobre aviso legal.
      3. Puedes navegar para ver los diferentes artículos de cada tipo, **PERO** si pinchas en el botón de compra, te aparecerá una página de error.
          > Actualmente estamos teniendo un problema con la opción de compra, si quiere algún producto, tan solo debe ponerse en contacto a través de las redes sociales.
-    4. En la siguiente animación puedes ver el funcionamiento de la tienda:
+     4. En la siguiente animación puedes ver el funcionamiento de la tienda:
        ![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P1/wiki/animacion.gif?raw=true)
 ## Autor
 
