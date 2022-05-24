@@ -34,7 +34,9 @@ Hola!! Bienvenido a mi tienda de ropa online. Estos son los pasos que tienes que
 3. Abrir el terminal, donde tendrás que escribir: node tienda.js (Tal y como se muestra en la animación)
 > Te saldrá este mensaje: _Servidor de la tienda escuchando en puerto: 9090_
 
-![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P1/wiki/animacion2.gif?raw=true)
+         ![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P1/wiki/animacion2.gif?raw=true)
+
+
 4. Abrir cualquier navegador, yo te recomiendo Mozilla Firefox, y escribir: localhost:9090
 5. ¡Ya estás dentro de mi tienda online! Ahora tan solo debes navegar por las distintas funcionalidades que tiene. Dichas funcionalidades son:
    * Hay cuatro productos a elegir:
