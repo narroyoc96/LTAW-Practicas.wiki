@@ -29,7 +29,7 @@ Partimos del servidor que creamos en la P3, el archivo **_chat-server.js_**  en 
   * Creamos la ventana principal y permitimos que tenga acceso al sistema
   * Cargamos la interfaz gráfica en html (nuestro caso, archivo _index.html_)
   * Obtenemos los elementos de la interfaz
-     * Versión code
+     * Versión node
      * Versión chrome
      * Versión electron
      * Arquitectura
