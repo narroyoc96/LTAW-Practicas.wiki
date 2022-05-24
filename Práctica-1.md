@@ -42,11 +42,11 @@ Hola!! Bienvenido a mi tienda de ropa online. Estos son los pasos que tienes que
      * Bolsos
    * Eliges un articulo, y automáticamente pasas a la página que contiene esos articulos que buscas.
    * En cada una de las páginas tienes acceso a:
-     1. Volver a la página principal, pulsando en el botón Inicio de la barra de arriba o pulsando sobre la imagen de la cabecera.
-     2. Saber sobre nosotros, el servicio que ofrecemos, nuestro contacto e información sobre aviso legal.
-     3. Puedes navegar para ver los diferentes artículos de cada tipo, **PERO** si pinchas en el botón de compra, te aparecerá una página de error.
+      * Volver a la página principal, pulsando en el botón Inicio de la barra de arriba o pulsando sobre la imagen de la cabecera.
+      * Saber sobre nosotros, el servicio que ofrecemos, nuestro contacto e información sobre aviso legal.
+      * Puedes navegar para ver los diferentes artículos de cada tipo, **PERO** si pinchas en el botón de compra, te aparecerá una página de error.
          > Actualmente estamos teniendo un problema con la opción de compra, si quiere algún producto, tan solo debe ponerse en contacto a través de las redes sociales.
-     4. En la siguiente animación puedes ver el funcionamiento de la tienda:
+      * En la siguiente animación puedes ver el funcionamiento de la tienda:
        ![](https://github.com/narroyoc96/LTAW-Practicas/blob/main/P1/wiki/animacion.gif?raw=true)
 ## Autor
 
